@@ -1,7 +1,21 @@
 {
- "updated": 1798655110,
+ "updated": 1798655531,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3091,
+   "key": "mercadolivre:MLB45254298",
+   "title": "Tv Stick Android Streaming Hdmi Wifi 4k 128gb",
+   "price": 139.0,
+   "original": 209.0,
+   "pct": 33,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_736919-MLA95970509444_102025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/tv-stick-android-streaming-hdmi-wifi-4k-128gb/p/MLB45254298?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798655511
+  },
   {
    "n": 3090,
    "key": "mercadolivre:MLB50196682",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795235095
-  },
-  {
-   "n": 3031,
-   "key": "mercadolivre:MLB77739989",
-   "title": "Cafeteira Italiana Moka inox 6 Xícaras Café Expresso Espresso Para Fogão Manual Tradicional Resistente 300 Ml Casa Premium Sólar",
-   "price": 62.86,
-   "original": 99.9,
-   "pct": 37,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_806693-MLA115059833664_082026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/cafeteira-italiana-moka-inox-6-xicaras-cafe-expresso-espresso-para-fogao-manual-tradicional-resistente-300-ml-casa-premi/p/MLB77739989?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795234674
   }
  ]
 }
