@@ -1,7 +1,21 @@
 {
- "updated": 1798662267,
+ "updated": 1798662691,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3108,
+   "key": "mercadolivre:MLB65850577",
+   "title": "Kit 2 Microfone Sem Fio Profissional Uhf Led Com Receptor Ec",
+   "price": 98.82,
+   "original": 145.33,
+   "pct": 32,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_753780-MLA107465566661_022026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/kit-2-microfone-sem-fio-profissional-uhf-led-com-receptor-ec/p/MLB65850577?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798662671
+  },
   {
    "n": 3107,
    "key": "mercadolivre:MLB85343436",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798637821
-  },
-  {
-   "n": 3048,
-   "key": "mercadolivre:MLB49492439",
-   "title": "Perfume Feminino Touti My Soul Floral Frutado 100 ml",
-   "price": 149.9,
-   "original": 199.99,
-   "pct": 25,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_926294-MLA113770016325_062026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/perfume-feminino-touti-my-soul-floral-frutado-100-ml/p/MLB49492439?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798637400
   }
  ]
 }
