@@ -1,7 +1,21 @@
 {
- "updated": 1798661425,
+ "updated": 1798661846,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3106,
+   "key": "mercadolivre:MLB77331725",
+   "title": "Alicate Tesoura para Cortar Arame Vergalhão e Cabo de Aço 3,2mm para Construção Serralheria Oficina Ferramenta Manual 8 Polegadas",
+   "price": 29.75,
+   "original": 64.99,
+   "pct": 54,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_659601-MLA116194121551_082026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/alicate-tesoura-para-cortar-arame-vergalhao-e-cabo-de-aco-3-2mm-para-construcao-serralheria-oficina-ferramenta-manual-8-/p/MLB77331725?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798661826
+  },
   {
    "n": 3105,
    "key": "mercadolivre:MLB79219958",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798636979
-  },
-  {
-   "n": 3046,
-   "key": "mercadolivre:MLB70449712",
-   "title": "Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco",
-   "price": 38.08,
-   "original": 69.9,
-   "pct": 46,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_617155-MLA118231595864_102026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco/p/MLB70449712?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798636558
   }
  ]
 }
