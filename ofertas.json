@@ -1,7 +1,21 @@
 {
- "updated": 1798658478,
+ "updated": 1798658899,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3099,
+   "key": "mercadolivre:MLB76467562",
+   "title": "Lamina Serra Multi-corte Oscilante Kit 5 Pçs Para Wesco Makita",
+   "price": 25.83,
+   "original": 75.99,
+   "pct": 66,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_607957-MLA119667530665_102026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/lamina-serra-multi-corte-oscilante-kit-5-pcs-para-wesco-makita/p/MLB76467562?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798658879
+  },
   {
    "n": 3098,
    "key": "mercadolivre:MLB50127539",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795238693
-  },
-  {
-   "n": 3039,
-   "key": "mercadolivre:MLB67134099",
-   "title": "Lixadeira Orbital DESOON 300W com Velocidade Ajustável e Coletor de Pó para Madeira e Parede",
-   "price": 154.71,
-   "original": 209.0,
-   "pct": 26,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_650950-MLA109449844213_032026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/lixadeira-orbital-desoon-300w-com-velocidade-ajustavel-e-coletor-de-po-para-madeira-e-parede/p/MLB67134099?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795238272
   }
  ]
 }
