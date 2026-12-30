@@ -1,7 +1,21 @@
 {
- "updated": 1798638683,
+ "updated": 1798639104,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3052,
+   "key": "mercadolivre:MLB18610706",
+   "title": "Kit Teclado E Mouse Sem Fio Logitech Mk235 Abnt2 Cinza Grafite",
+   "price": 147.0,
+   "original": 183.0,
+   "pct": 20,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_735713-MLA99973706633_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/kit-teclado-e-mouse-sem-fio-logitech-mk235-abnt2-cinza-grafite/p/MLB18610706?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798639084
+  },
   {
    "n": 3051,
    "key": "mercadolivre:MLB74678961",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795213486
-  },
-  {
-   "n": 2992,
-   "key": "mercadolivre:MLB53466314",
-   "title": "Microfone Gamer Havit GK65 USB Cardioide com RGB para PC e Live",
-   "price": 208.89,
-   "original": 232.1,
-   "pct": 10,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_859343-MLA99572307276_122025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/microfone-gamer-havit-gk65-usb-cardioide-com-rgb-para-pc-e-live/p/MLB53466314?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795213065
   }
  ]
 }
