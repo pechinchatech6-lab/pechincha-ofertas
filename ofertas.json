@@ -1,7 +1,21 @@
 {
- "updated": 1798653004,
+ "updated": 1798653425,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3086,
+   "key": "mercadolivre:MLB26607986",
+   "title": "Climatizador de Ar Ventisol CLIN16L-02 16L 130W Cinza",
+   "price": 649.0,
+   "original": 1129.0,
+   "pct": 43,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_703745-MLA110918401915_042026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/climatizador-de-ar-ventisol-clin16l-02-16l-130w-cinza/p/MLB26607986?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798653405
+  },
   {
    "n": 3085,
    "key": "mercadolivre:MLB56343340",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795232990
-  },
-  {
-   "n": 3026,
-   "key": "mercadolivre:MLB61072496",
-   "title": "Caixa De Som Pc Notebook Gamer Soundbar Usb 6w Estéreo P2",
-   "price": 48.0,
-   "original": 78.9,
-   "pct": 39,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_644552-MLA120792015981_112026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/caixa-de-som-pc-notebook-gamer-soundbar-usb-6w-estereo-p2/p/MLB61072496?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795231944
   }
  ]
 }
