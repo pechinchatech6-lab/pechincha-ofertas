@@ -1,7 +1,21 @@
 {
- "updated": 1798656373,
+ "updated": 1798656794,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3094,
+   "key": "mercadolivre:MLB58623212",
+   "title": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder",
+   "price": 1829.9,
+   "original": 2029.9,
+   "pct": 10,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_911157-MLA122490855486_122026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/nintendo-switch-console-oled-64gb-super-mario-bros-wonder/p/MLB58623212?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798656774
+  },
   {
    "n": 3093,
    "key": "mercadolivre:MLB24112305",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795236588
-  },
-  {
-   "n": 3034,
-   "key": "mercadolivre:MLB47809248",
-   "title": "Caixa de Som Bluetooth, JBL Flip 7, JBL Pro Sound com AI Sound Boost, IP68, Auracast, até 16h de Reprodução, Playtime Boost, PushLock e Áudio sem Perdas USB-C, ",
-   "price": 569.0,
-   "original": 759.0,
-   "pct": 25,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_995433-MLA120976087447_112026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-jbl-flip-7-jbl-pro-sound-com-ai-sound-boost-ip68-auracast-ate-16h-de-reproducao-playtime-boost-pu/p/MLB47809248?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795236167
   }
  ]
 }
