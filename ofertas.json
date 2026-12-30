@@ -1,7 +1,21 @@
 {
- "updated": 1798650897,
+ "updated": 1798651320,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3081,
+   "key": "mercadolivre:MLB87373695",
+   "title": "Kit Mangueira para Lavadora de Alta Pressão com Registro Engate Rápido Snow Foam e 5 Bicos para Wap Karcher e Electrolux",
+   "price": 179.0,
+   "original": 299.0,
+   "pct": 40,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_770426-MLA123475244211_122026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/kit-mangueira-para-lavadora-de-alta-pressao-com-registro-engate-rapido-snow-foam-e-5-bicos-para-wap-karcher-e-electrolux/p/MLB87373695?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798651300
+  },
   {
    "n": 3080,
    "key": "mercadolivre:MLB38650483",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795229421
-  },
-  {
-   "n": 3021,
-   "key": "mercadolivre:MLB80306555",
-   "title": "Kit 10 Lâminas de Serra Sabre Evofix HSS para Madeira, Metal e PVC – Encaixe Universal",
-   "price": 55.99,
-   "original": 69.99,
-   "pct": 20,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_897136-MLA117441653026_102026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/kit-10-laminas-de-serra-sabre-evofix-hss-para-madeira-metal-e-pvc-encaixe-universal/p/MLB80306555?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795229000
   }
  ]
 }
