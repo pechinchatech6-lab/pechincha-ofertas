@@ -1,7 +1,21 @@
 {
- "updated": 1798644161,
+ "updated": 1798644582,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3065,
+   "key": "mercadolivre:MLB18953093",
+   "title": "Whey Protein Growth Concentrado 1kg Sabor Baunilha",
+   "price": 149.9,
+   "original": 279.9,
+   "pct": 46,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_824274-MLA98770399871_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/whey-protein-growth-concentrado-1kg-sabor-baunilha/p/MLB18953093?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798644562
+  },
   {
    "n": 3064,
    "key": "mercadolivre:MLB38471378",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795221249
-  },
-  {
-   "n": 3005,
-   "key": "mercadolivre:MLB42520227",
-   "title": "Smartwatch Xiaomi Redmi Watch 5 Lite 1.96 Preto",
-   "price": 298.79,
-   "original": 383.99,
-   "pct": 22,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_748690-MLA109857707572_042026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/smartwatch-xiaomi-redmi-watch-5-lite-1-96-preto/p/MLB42520227?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795220828
   }
  ]
 }
