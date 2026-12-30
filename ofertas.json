@@ -1,7 +1,21 @@
 {
- "updated": 1798655952,
+ "updated": 1798656373,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3093,
+   "key": "mercadolivre:MLB24112305",
+   "title": "Skelt Hidratante Amalfi Sunset 200g | Hidrata o Corpo, Vitamina E, Manteiga de Karité, Pele Hidratada por 48 Horas, Rápida Absorção, Renovação Celular, Maciez |",
+   "price": 97.41,
+   "original": 120.9,
+   "pct": 19,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_679761-MLA80376895962_112024-F.jpg",
+   "link": "https://www.mercadolivre.com.br/skelt-hidratante-amalfi-sunset-200g-hidrata-o-corpo-vitamina-e-manteiga-de-karite-pele-hidratada-por-48-horas-rapida-abs/p/MLB24112305?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798656353
+  },
   {
    "n": 3092,
    "key": "mercadolivre:MLB39960346",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795236167
-  },
-  {
-   "n": 3033,
-   "key": "mercadolivre:MLB79637754",
-   "title": "Chaleira De Vidro Tampa De Bambu Transparente com Filtro Infusor Inox para Chá Café Transparente Pacotinho Decor",
-   "price": 27.9,
-   "original": 44.99,
-   "pct": 38,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_835788-MLA119416092810_112026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/chaleira-de-vidro-tampa-de-bambu-transparente-com-filtro-infusor-inox-para-cha-cafe-transparente-pacotinho-decor/p/MLB79637754?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795235516
   }
  ]
 }
