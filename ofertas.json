@@ -1,7 +1,21 @@
 {
- "updated": 1798660162,
+ "updated": 1798660583,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3103,
+   "key": "mercadolivre:MLB18932156",
+   "title": "Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás",
+   "price": 152.03,
+   "original": 172.9,
+   "pct": 12,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_620576-MLA99958768953_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/ventilador-de-mesa-30cm-super-power-60w-preto-127v-6-pas/p/MLB18932156?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798660563
+  },
   {
    "n": 3102,
    "key": "mercadolivre:MLB36014524",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798635716
-  },
-  {
-   "n": 3043,
-   "key": "mercadolivre:MLB64333789",
-   "title": "Motorola Moto G06 Dual Sim 128GB, 4GB de RAM (até 12GB), bateria de 5200 mAh, Gorilla Glass 3 e proteção IP64.",
-   "price": 1047.79,
-   "original": 1656.0,
-   "pct": 37,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_950509-MLA104892646697_012026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/motorola-moto-g06-dual-sim-128gb-4gb-de-ram-ate-12gb-bateria-de-5200-mah-gorilla-glass-3-e-protecao-ip64/p/MLB64333789?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798635295
   }
  ]
 }
