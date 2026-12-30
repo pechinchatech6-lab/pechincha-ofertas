@@ -1,7 +1,21 @@
 {
- "updated": 1798642898,
+ "updated": 1798643319,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3062,
+   "key": "mercadolivre:MLB74882390",
+   "title": "Caixa De Som Amplificada Mondial Cm-220-n Bluetooth",
+   "price": 245.89,
+   "original": 399.0,
+   "pct": 38,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_674559-MLA114054123735_072026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/caixa-de-som-amplificada-mondial-cm-220-n-bluetooth/p/MLB74882390?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798643299
+  },
   {
    "n": 3061,
    "key": "mercadolivre:MLB37942985",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795219753
-  },
-  {
-   "n": 3002,
-   "key": "mercadolivre:MLB66454503",
-   "title": "Tênis Olympikus Beats",
-   "price": 254.91,
-   "original": 299.9,
-   "pct": 15,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_961324-MLA108569831253_032026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/tenis-olympikus-beats/p/MLB66454503?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795219332
   }
  ]
 }
