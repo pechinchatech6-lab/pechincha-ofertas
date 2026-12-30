@@ -1,7 +1,21 @@
 {
- "updated": 1798649634,
+ "updated": 1798650055,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3078,
+   "key": "mercadolivre:MLB62063542",
+   "title": "Despertador Digital Bluetooth G50 Relógio de Mesa LED Espelhado com Rádio FM Caixa de Som Duplo Alarme Sensor de Temperatura USB AUX Som Estéreo para Quarto Cab",
+   "price": 55.0,
+   "original": 110.0,
+   "pct": 50,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_801211-MLA118406742432_102026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/despertador-digital-bluetooth-g50-relogio-de-mesa-led-espelhado-com-radio-fm-caixa-de-som-duplo-alarme-sensor-de-tempera/p/MLB62063542?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798650035
+  },
   {
    "n": 3077,
    "key": "mercadolivre:MLB18725403",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795228158
-  },
-  {
-   "n": 3018,
-   "key": "mercadolivre:MLB26106705",
-   "title": "Secador de Cabelo Gama Eleganza Plus Ceramic Íon 127V Preto",
-   "price": 131.93,
-   "original": 199.9,
-   "pct": 34,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_712365-MLA118127908225_092026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/secador-de-cabelo-gama-eleganza-plus-ceramic-ion-127v-preto/p/MLB26106705?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795227737
   }
  ]
 }
