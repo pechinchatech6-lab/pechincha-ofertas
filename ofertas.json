@@ -1,7 +1,21 @@
 {
- "updated": 1798663954,
+ "updated": 1798664375,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3112,
+   "key": "mercadolivre:MLB22203782",
+   "title": "Óleo Capilar wella Oil Reflect 30ml",
+   "price": 30.0,
+   "original": 69.9,
+   "pct": 57,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_690433-MLA116380162305_082026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/oleo-capilar-wella-oil-reflect-30ml/p/MLB22203782?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798664355
+  },
   {
    "n": 3111,
    "key": "mercadolivre:MLB82391678",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798639506
-  },
-  {
-   "n": 3052,
-   "key": "mercadolivre:MLB18610706",
-   "title": "Kit Teclado E Mouse Sem Fio Logitech Mk235 Abnt2 Cinza Grafite",
-   "price": 147.0,
-   "original": 183.0,
-   "pct": 20,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_735713-MLA99973706633_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/kit-teclado-e-mouse-sem-fio-logitech-mk235-abnt2-cinza-grafite/p/MLB18610706?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798639084
   }
  ]
 }
