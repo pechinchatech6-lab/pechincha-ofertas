@@ -1,7 +1,21 @@
 {
- "updated": 1798645003,
+ "updated": 1798645424,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3067,
+   "key": "mercadolivre:MLB79663696",
+   "title": "1 Par Meia Polaina Aeróbica Academia Esporte Fitness Premium Cor Roxo Desenho do tecido Lisa Tamanho Único",
+   "price": 18.33,
+   "original": 27.8,
+   "pct": 34,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_987354-MLA118009293495_092026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/1-par-meia-polaina-aerobica-academia-esporte-fitness-premium-cor-roxo-desenho-do-tecido-lisa-tamanho-unico/p/MLB79663696?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798645404
+  },
   {
    "n": 3066,
    "key": "mercadolivre:MLB54014512",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795222091
-  },
-  {
-   "n": 3007,
-   "key": "mercadolivre:MLB79287290",
-   "title": "Relógio Inteligente Xiaomi Redmi Watch 6 Active Preto",
-   "price": 298.76,
-   "original": 388.0,
-   "pct": 23,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_965138-MLA117575256419_092026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/relogio-inteligente-xiaomi-redmi-watch-6-active-preto/p/MLB79287290?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795221670
   }
  ]
 }
