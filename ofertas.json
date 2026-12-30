@@ -1,7 +1,21 @@
 {
- "updated": 1798661846,
+ "updated": 1798662267,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3107,
+   "key": "mercadolivre:MLB85343436",
+   "title": "Shampoo Tintura Capilar Castanho 500ml 4 em 1 Tonalizante Cobre Fios Brancos Coloração Sem Amônia Cor Duradoura Hidratação Profunda Fórmula Vegetal Cabelos Cast",
+   "price": 41.19,
+   "original": 100.0,
+   "pct": 59,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_795131-MLA121084010820_122026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/shampoo-tintura-capilar-castanho-500ml-4-em-1-tonalizante-cobre-fios-brancos-coloracao-sem-amonia-cor-duradoura-hidratac/p/MLB85343436?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798662247
+  },
   {
    "n": 3106,
    "key": "mercadolivre:MLB77331725",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798637400
-  },
-  {
-   "n": 3047,
-   "key": "mercadolivre:MLB45160657",
-   "title": "Mouse Gamer M711 Cobra Chroma Redragon Com fio Para Jogos 12.400 DPI Com Led RGB Preto",
-   "price": 68.11,
-   "original": 143.43,
-   "pct": 53,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/mouse-gamer-m711-cobra-chroma-redragon-com-fio-para-jogos-12-400-dpi-com-led-rgb-preto/p/MLB45160657?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798636979
   }
  ]
 }
