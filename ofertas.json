@@ -1,7 +1,21 @@
 {
- "updated": 1798645424,
+ "updated": 1798645845,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3068,
+   "key": "mercadolivre:MLB59660744",
+   "title": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto B",
+   "price": 208.9,
+   "original": 365.99,
+   "pct": 43,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_784663-MLA117801956087_092026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/projetor-hy320-hardline-smart-tv-android-wifi-6-390-ansi-1200-lumens-full-hd-1080p-suporte-4k-hdmi-bluetooth-85-200-pole/p/MLB59660744?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798645825
+  },
   {
    "n": 3067,
    "key": "mercadolivre:MLB79663696",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795223542
-  },
-  {
-   "n": 3008,
-   "key": "mercadolivre:MLB18391232",
-   "title": "NIVEA Loção Deo-Hidratante Corporal Milk 400ml, 72h de hidratação, Cuidado Intensivo",
-   "price": 18.32,
-   "original": 26.99,
-   "pct": 32,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_974841-MLA121137466497_112026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/nivea-locao-deo-hidratante-corporal-milk-400ml-72h-de-hidratacao-cuidado-intensivo/p/MLB18391232?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795222091
   }
  ]
 }
