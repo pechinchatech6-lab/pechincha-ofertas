@@ -1,7 +1,21 @@
 {
- "updated": 1798650476,
+ "updated": 1798650897,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3080,
+   "key": "mercadolivre:MLB38650483",
+   "title": "Caixa de Som Boombox Plus AIWA BBS-01-GR 200W Bluetooth 30H IP66 USB Verde",
+   "price": 1318.68,
+   "original": 1998.0,
+   "pct": 34,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_843555-MLA99943173993_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-gr-200w-bluetooth-30h-ip66-usb-verde/p/MLB38650483?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798650877
+  },
   {
    "n": 3079,
    "key": "mercadolivre:MLB30144703",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795229000
-  },
-  {
-   "n": 3020,
-   "key": "mercadolivre:MLB45981292",
-   "title": "Barbeador Elétrico Acabamento Shaver Kemei 2024 Cor Preto",
-   "price": 51.53,
-   "original": 78.9,
-   "pct": 35,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_767508-MLA99987776009_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/barbeador-eletrico-acabamento-shaver-kemei-2024-cor-preto/p/MLB45981292?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795228579
   }
  ]
 }
