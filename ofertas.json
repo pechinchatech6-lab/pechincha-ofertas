@@ -1,7 +1,21 @@
 {
- "updated": 1798635315,
+ "updated": 1798635736,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3044,
+   "key": "mercadolivre:MLB51189130",
+   "title": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
+   "price": 151.0,
+   "original": 299.0,
+   "pct": 49,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_661929-MLA118777056008_102026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/perfume-lattafa-asad-eau-de-parfum-100ml-masculino-versao-importada/p/MLB51189130?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798635716
+  },
   {
    "n": 3043,
    "key": "mercadolivre:MLB64333789",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795209734
-  },
-  {
-   "n": 2984,
-   "key": "mercadolivre:MLB79529287",
-   "title": "Smart TV Philips 43\" QLED Full HD 43PQG6921/78 Sem Bordas HDR10 e Dolby Audio",
-   "price": 1439.98,
-   "original": 2149.0,
-   "pct": 33,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_739870-MLA117019190220_102026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/smart-tv-philips-43-qled-full-hd-43pqg6921-78-sem-bordas-hdr10-e-dolby-audio/p/MLB79529287?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795209313
   }
  ]
 }
