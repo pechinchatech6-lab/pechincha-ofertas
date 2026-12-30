@@ -1,7 +1,21 @@
 {
- "updated": 1798662691,
+ "updated": 1798663112,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3109,
+   "key": "mercadolivre:MLB81512780",
+   "title": "Secador de Cabelo Philco PSC3500A - BIVOLT",
+   "price": 439.0,
+   "original": 599.0,
+   "pct": 27,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_884545-MLA120814628629_112026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/secador-de-cabelo-philco-psc3500a-bivolt/p/MLB81512780?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798663092
+  },
   {
    "n": 3108,
    "key": "mercadolivre:MLB65850577",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798638242
-  },
-  {
-   "n": 3049,
-   "key": "mercadolivre:MLB69598092",
-   "title": "Calça Capri Estética 54593 Shapewear Modeladora Preto Gg Liz Sépia G",
-   "price": 83.81,
-   "original": 149.9,
-   "pct": 44,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_838233-MLA111595818361_052026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/calca-capri-estetica-54593-shapewear-modeladora-preto-gg-liz-sepia-g/p/MLB69598092?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798637821
   }
  ]
 }
