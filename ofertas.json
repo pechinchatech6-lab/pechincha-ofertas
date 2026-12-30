@@ -1,7 +1,21 @@
 {
- "updated": 1798646266,
+ "updated": 1798646687,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3070,
+   "key": "mercadolivre:MLB66055148",
+   "title": "Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb",
+   "price": 917.1,
+   "original": 1999.0,
+   "pct": 54,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_778452-MLA107805437109_022026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/smart-tv-32-philco-roku-tv-dolby-audio-hdr10-p32crb/p/MLB66055148?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798646667
+  },
   {
    "n": 3069,
    "key": "mercadolivre:MLB47710879",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795224584
-  },
-  {
-   "n": 3010,
-   "key": "mercadolivre:MLB40161724",
-   "title": "Escova Rotativa Ceramica Tourmaline Ion Golden Rose ERB-01 Mondial",
-   "price": 135.92,
-   "original": 169.9,
-   "pct": 20,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_800056-MLA102296735051_122025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/escova-rotativa-ceramica-tourmaline-ion-golden-rose-erb-01-mondial/p/MLB40161724?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795223963
   }
  ]
 }
