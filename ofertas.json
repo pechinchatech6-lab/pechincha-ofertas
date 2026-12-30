@@ -1,7 +1,21 @@
 {
- "updated": 1798642477,
+ "updated": 1798642898,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3061,
+   "key": "mercadolivre:MLB37942985",
+   "title": "Porta Suplementos Multiuso Prottector 4 Potes Rosa",
+   "price": 37.08,
+   "original": 78.9,
+   "pct": 53,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_937024-MLU78164434728_082024-F.jpg",
+   "link": "https://www.mercadolivre.com.br/porta-suplementos-multiuso-prottector-4-potes-rosa/p/MLB37942985?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798642878
+  },
   {
    "n": 3060,
    "key": "mercadolivre:MLB66912194",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795219332
-  },
-  {
-   "n": 3001,
-   "key": "mercadolivre:MLB47100887",
-   "title": "Kit Maquiagem Infantil Kalon Lashes Maleta 8 Peças Com Batom e Acessórios",
-   "price": 49.99,
-   "original": 78.99,
-   "pct": 37,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_758173-MLA112465206752_062026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/kit-maquiagem-infantil-kalon-lashes-maleta-8-pecas-com-batom-e-acessorios/p/MLB47100887?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795217672
   }
  ]
 }
