@@ -1,7 +1,21 @@
 {
- "updated": 1798660583,
+ "updated": 1798661004,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3104,
+   "key": "mercadolivre:MLB19766897",
+   "title": "EUCERIN Protetor Solar Facial Antimanchas Cor Média FPS 70 50ml, Pigment Control, Proteção UVA, UVB e Luz Visível, Thiamidol",
+   "price": 91.89,
+   "original": 129.9,
+   "pct": 29,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_823309-MLA105573152087_012026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/eucerin-protetor-solar-facial-antimanchas-cor-media-fps-70-50ml-pigment-control-protecao-uva-uvb-e-luz-visivel-thiamidol/p/MLB19766897?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798660984
+  },
   {
    "n": 3103,
    "key": "mercadolivre:MLB18932156",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798636137
-  },
-  {
-   "n": 3044,
-   "key": "mercadolivre:MLB51189130",
-   "title": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
-   "price": 151.0,
-   "original": 299.0,
-   "pct": 49,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_661929-MLA118777056008_102026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/perfume-lattafa-asad-eau-de-parfum-100ml-masculino-versao-importada/p/MLB51189130?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798635716
   }
  ]
 }
