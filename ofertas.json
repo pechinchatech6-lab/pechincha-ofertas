@@ -1,7 +1,21 @@
 {
- "updated": 1798641635,
+ "updated": 1798642056,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3059,
+   "key": "mercadolivre:MLB46439669",
+   "title": "Caixa de Som AIWA Boombox Plus 200W Bivolt AWS-BBS-01-B",
+   "price": 1450.52,
+   "original": 2500.9,
+   "pct": 42,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_853211-MLA89578985576_082025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/caixa-de-som-aiwa-boombox-plus-200w-bivolt-aws-bbs-01-b/p/MLB46439669?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798642036
+  },
   {
    "n": 3058,
    "key": "mercadolivre:MLB26622106",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795217251
-  },
-  {
-   "n": 2999,
-   "key": "mercadolivre:MLB75898900",
-   "title": "Nível Laser Verde 16 Linhas War Shark 360° Autonivelante + 2 Baterias",
-   "price": 199.0,
-   "original": 400.0,
-   "pct": 50,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_612772-MLA117503682685_092026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/nivel-laser-verde-16-linhas-war-shark-360-autonivelante-2-baterias/p/MLB75898900?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795216203
   }
  ]
 }
