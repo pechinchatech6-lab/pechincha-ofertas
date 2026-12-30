@@ -1,7 +1,21 @@
 {
- "updated": 1798657215,
+ "updated": 1798657636,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3096,
+   "key": "mercadolivre:MLB63036814",
+   "title": "Smart Tv 32 Philco P32vik Roku Led Dolby Audio Hdr Wi-fi 110/220v",
+   "price": 1049.0,
+   "original": 1499.0,
+   "pct": 30,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_904550-MLA100972962937_122025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/smart-tv-32-philco-p32vik-roku-led-dolby-audio-hdr-wi-fi-110-220v/p/MLB63036814?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798657616
+  },
   {
    "n": 3095,
    "key": "mercadolivre:MLB79599628",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795237430
-  },
-  {
-   "n": 3036,
-   "key": "mercadolivre:MLB50026187",
-   "title": "Kit Skincare Gel de Limpeza e Hidratante com Vitamina C, Ação Antioleosidade e Uniformizadora, Pele Iluminada e Hidratada, Uniform & Matte Garnier 150g",
-   "price": 41.55,
-   "original": 67.7,
-   "pct": 39,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_994620-MLA84725346069_052025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/kit-skincare-gel-de-limpeza-e-hidratante-com-vitamina-c-acao-antioleosidade-e-uniformizadora-pele-iluminada-e-hidratada-/p/MLB50026187?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795237009
   }
  ]
 }
