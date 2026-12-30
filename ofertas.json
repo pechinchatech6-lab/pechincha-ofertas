@@ -1,7 +1,21 @@
 {
- "updated": 1798648371,
+ "updated": 1798648792,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3075,
+   "key": "mercadolivre:MLB81297572",
+   "title": "Sandália Rasteirinha Madeleine Brazil",
+   "price": 37.9,
+   "original": 49.9,
+   "pct": 24,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_965195-MLA120493473761_102026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/sandalia-rasteirinha-madeleine-brazil/p/MLB81297572?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798648772
+  },
   {
    "n": 3074,
    "key": "mercadolivre:MLB50942361",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795226895
-  },
-  {
-   "n": 3015,
-   "key": "mercadolivre:MLB65069504",
-   "title": "Geladeira Consul Cycle Defrost 332 Litros Duplex - CRD37MB",
-   "price": 1939.0,
-   "original": 2154.0,
-   "pct": 10,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_980792-MLA105507030150_012026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/geladeira-consul-cycle-defrost-332-litros-duplex-crd37mb/p/MLB65069504?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795226474
   }
  ]
 }
