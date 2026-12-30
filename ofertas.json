@@ -1,7 +1,21 @@
 {
- "updated": 1798639526,
+ "updated": 1798639947,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3054,
+   "key": "mercadolivre:MLB24117280",
+   "title": "Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto",
+   "price": 70.36,
+   "original": 149.0,
+   "pct": 53,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-dapon-h02d-modo-sem-fio-e-p2-3-5mm-dobravel-almofadas-macias-microfone-integrado-controle-no-fo/p/MLB24117280?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798639927
+  },
   {
    "n": 3053,
    "key": "mercadolivre:MLB82627361",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795214328
-  },
-  {
-   "n": 2994,
-   "key": "mercadolivre:MLB79371322",
-   "title": "Depilador Aparador Elétrico Feminino Indolor 4 Em 1 Pelos Íntimo Facial Nariz Orelha Sobrancelha - Crowley",
-   "price": 35.49,
-   "original": 54.9,
-   "pct": 35,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_993413-MLA116209048116_092026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/depilador-aparador-eletrico-feminino-indolor-4-em-1-pelos-intimo-facial-nariz-orelha-sobrancelha-crowley/p/MLB79371322?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795213907
   }
  ]
 }
