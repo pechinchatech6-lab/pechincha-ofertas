@@ -1,7 +1,21 @@
 {
- "updated": 1798652583,
+ "updated": 1798653004,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3085,
+   "key": "mercadolivre:MLB56343340",
+   "title": "Calça Shapewear Feminino 54593 Capri Sépia Liz",
+   "price": 83.81,
+   "original": 149.9,
+   "pct": 44,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_649746-MLA112155289503_052026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/calca-shapewear-feminino-54593-capri-sepia-liz/p/MLB56343340?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798652984
+  },
   {
    "n": 3084,
    "key": "mercadolivre:MLB32419427",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795231944
-  },
-  {
-   "n": 3025,
-   "key": "mercadolivre:MLB25295297",
-   "title": "Mini Mixer Elétrico Portátil Misturador De Bebidas Café Leite Cappuccino Whey Protein Shake Ovos Espumador Batedor Fouet Inox Compacto Cozinha Drinks Mackie Fer",
-   "price": 19.9,
-   "original": 44.9,
-   "pct": 56,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_938885-MLA117943518284_102026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/mini-mixer-eletrico-portatil-misturador-de-bebidas-cafe-leite-cappuccino-whey-protein-shake-ovos-espumador-batedor-fouet/p/MLB25295297?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795230684
   }
  ]
 }
