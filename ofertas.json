@@ -1,7 +1,21 @@
 {
- "updated": 1798644582,
+ "updated": 1798645003,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3066,
+   "key": "mercadolivre:MLB54014512",
+   "title": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
+   "price": 219.12,
+   "original": 599.9,
+   "pct": 63,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_947612-MLA99369632726_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/roku-streaming-stick-para-tv-hd-fhd-controle-por-voz/p/MLB54014512?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798644983
+  },
   {
    "n": 3065,
    "key": "mercadolivre:MLB18953093",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795221670
-  },
-  {
-   "n": 3006,
-   "key": "mercadolivre:MLB25327723",
-   "title": "Escova Secadora Philco PES19SG BIVOLT",
-   "price": 143.9,
-   "original": 193.48,
-   "pct": 26,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_663277-MLA91956845965_092025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/escova-secadora-philco-pes19sg-bivolt/p/MLB25327723?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795221249
   }
  ]
 }
