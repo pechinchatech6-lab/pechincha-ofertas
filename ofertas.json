@@ -1,7 +1,21 @@
 {
- "updated": 1798643740,
+ "updated": 1798644161,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3064,
+   "key": "mercadolivre:MLB38471378",
+   "title": "Soundbar LG S40T Bluetooth, 300W, Som Imersivo Design Compacto, Conectividade, Ideal para TV e Entretenimento em Casa",
+   "price": 1029.0,
+   "original": 1499.0,
+   "pct": 31,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_982600-MLA96151189893_102025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/soundbar-lg-s40t-bluetooth-300w-som-imersivo-design-compacto-conectividade-ideal-para-tv-e-entretenimento-em-casa/p/MLB38471378?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798644141
+  },
   {
    "n": 3063,
    "key": "mercadolivre:MLB38659083",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795220828
-  },
-  {
-   "n": 3004,
-   "key": "mercadolivre:MLB77356916",
-   "title": "Boné Ny New York Unissex Yankees Fitão Trucker Masculino Feminino Moda Verão Marca Lemon Shark Cor Azul-marinho e Branco",
-   "price": 31.99,
-   "original": 44.99,
-   "pct": 29,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_772153-MLA116204648701_082026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/bone-ny-new-york-unissex-yankees-fitao-trucker-masculino-feminino-moda-verao-marca-lemon-shark-cor-azul-marinho-e-branco/p/MLB77356916?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795220407
   }
  ]
 }
