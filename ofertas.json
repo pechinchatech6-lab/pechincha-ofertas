@@ -1,7 +1,21 @@
 {
- "updated": 1798647108,
+ "updated": 1798647529,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3072,
+   "key": "mercadolivre:MLB27111981",
+   "title": "PEDESTAL P/CAIXA DE SOM HAYONIK PA 110 - AJUSTAVEL",
+   "price": 119.0,
+   "original": 144.0,
+   "pct": 17,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_881589-MLA99450920292_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/pedestal-p-caixa-de-som-hayonik-pa-110-ajustavel/p/MLB27111981?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798647509
+  },
   {
    "n": 3071,
    "key": "mercadolivre:MLB19037310",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795225632
-  },
-  {
-   "n": 3012,
-   "key": "mercadolivre:MLB18572393",
-   "title": "Secador De Cabelos Taiff Style Pro 2000w Prata",
-   "price": 198.94,
-   "original": 363.65,
-   "pct": 45,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_811448-MLA99465155192_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/secador-de-cabelos-taiff-style-pro-2000w-prata/p/MLB18572393?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795225005
   }
  ]
 }
