@@ -1,7 +1,21 @@
 {
- "updated": 1798638262,
+ "updated": 1798638683,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3051,
+   "key": "mercadolivre:MLB74678961",
+   "title": "Mochila jiesipote-9242 À Prova D'água Reforçada Expansível Cor Preto",
+   "price": 89.99,
+   "original": 269.0,
+   "pct": 67,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_974980-MLA112776013576_062026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/mochila-jiesipote-9242-a-prova-d-agua-reforcada-expansivel-cor-preto/p/MLB74678961?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798638663
+  },
   {
    "n": 3050,
    "key": "mercadolivre:MLB16211422",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795213065
-  },
-  {
-   "n": 2991,
-   "key": "mercadolivre:MLB18640232",
-   "title": "Forno Elétrico De Bancada 110v Nardelli Top60 60litros Black",
-   "price": 385.45,
-   "original": 631.9,
-   "pct": 39,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_892018-MLA99513575620_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/forno-eletrico-de-bancada-110v-nardelli-top60-60litros-black/p/MLB18640232?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795212456
   }
  ]
 }
