@@ -1,7 +1,21 @@
 {
- "updated": 1798655531,
+ "updated": 1798655952,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3092,
+   "key": "mercadolivre:MLB39960346",
+   "title": "Controle Sem Fio Joystick REDFIN Bluetooth Compatível Para Ps4 Videogame Tv Samsung Pc P4 Ps 4 Manete Pc Gamer Tv Smart Controle Bluetooth Celular Headset Sem F",
+   "price": 59.9,
+   "original": 114.9,
+   "pct": 48,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/controle-sem-fio-joystick-redfin-bluetooth-compativel-para-ps4-videogame-tv-samsung-pc-p4-ps-4-manete-pc-gamer-tv-smart-/p/MLB39960346?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798655932
+  },
   {
    "n": 3091,
    "key": "mercadolivre:MLB45254298",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795235516
-  },
-  {
-   "n": 3032,
-   "key": "mercadolivre:MLB69204083",
-   "title": "Esmerilhadeira Lixadeira Angular 950w 6 Velocidades 115mm Amarelo 60hz",
-   "price": 139.0,
-   "original": 300.0,
-   "pct": 54,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_985186-MLA111238705441_052026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/esmerilhadeira-lixadeira-angular-950w-6-velocidades-115mm-amarelo-60hz/p/MLB69204083?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795235095
   }
  ]
 }
