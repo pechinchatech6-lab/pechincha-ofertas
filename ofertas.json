@@ -1,7 +1,21 @@
 {
- "updated": 1798648792,
+ "updated": 1798649213,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3076,
+   "key": "mercadolivre:MLB53666291",
+   "title": "Controle Gamesir T4 Nova Lite Sem Fio Para Pc Switch Android Ios Steam Hall Effect Cor Space Purple",
+   "price": 167.62,
+   "original": 299.0,
+   "pct": 44,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_628100-MLA99480320238_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/controle-gamesir-t4-nova-lite-sem-fio-para-pc-switch-android-ios-steam-hall-effect-cor-space-purple/p/MLB53666291?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798649193
+  },
   {
    "n": 3075,
    "key": "mercadolivre:MLB81297572",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795227316
-  },
-  {
-   "n": 3016,
-   "key": "mercadolivre:MLB38714294",
-   "title": "Aparador de Pelos Philco Multigroom 8 Em 1 Pap16 Cor Chumbo",
-   "price": 109.9,
-   "original": 169.9,
-   "pct": 35,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_999787-MLA100009174297_122025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/aparador-de-pelos-philco-multigroom-8-em-1-pap16-cor-chumbo/p/MLB38714294?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795226895
   }
  ]
 }
