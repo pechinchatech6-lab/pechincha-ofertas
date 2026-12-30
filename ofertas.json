@@ -1,7 +1,21 @@
 {
- "updated": 1798654268,
+ "updated": 1798654689,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3089,
+   "key": "mercadolivre:MLB76561818",
+   "title": "Relógio De Pulso Feminino Kit Folheado A Ouro 18k Kit Presente Semi Jóia Luxuosa Qualidade Marca Popsy",
+   "price": 49.9,
+   "original": 79.9,
+   "pct": 38,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_880664-MLA115851639029_082026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/relogio-de-pulso-feminino-kit-folheado-a-ouro-18k-kit-presente-semi-joia-luxuosa-qualidade-marca-popsy/p/MLB76561818?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798654669
+  },
   {
    "n": 3088,
    "key": "mercadolivre:MLB47437377",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795234253
-  },
-  {
-   "n": 3029,
-   "key": "mercadolivre:MLB32265367",
-   "title": "Relógio De Parede Digital LT-1970",
-   "price": 67.08,
-   "original": 126.58,
-   "pct": 47,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_633293-MLA99445948004_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/relogio-de-parede-digital-lt-1970/p/MLB32265367?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795233832
   }
  ]
 }
