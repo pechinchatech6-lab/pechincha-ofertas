@@ -1,7 +1,21 @@
 {
- "updated": 1798663533,
+ "updated": 1798663954,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3111,
+   "key": "mercadolivre:MLB82391678",
+   "title": "Kit Chave de Impacto Sem Fio Profissional 21V 1800Nm sem Escovas 8000RPM com 2 Baterias de 13000 mAh, Potente 1500W, Encaixe 1/2 + 1/4, Velocidade Variável, Luz",
+   "price": 298.0,
+   "original": 569.0,
+   "pct": 48,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_682593-MLA121445030977_112026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/kit-chave-de-impacto-sem-fio-profissional-21v-1800nm-sem-escovas-8000rpm-com-2-baterias-de-13000-mah-potente-1500w-encai/p/MLB82391678?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798663934
+  },
   {
    "n": 3110,
    "key": "mercadolivre:MLB78840757",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798639084
-  },
-  {
-   "n": 3051,
-   "key": "mercadolivre:MLB74678961",
-   "title": "Mochila jiesipote-9242 À Prova D'água Reforçada Expansível Cor Preto",
-   "price": 89.99,
-   "original": 269.0,
-   "pct": 67,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_974980-MLA112776013576_062026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/mochila-jiesipote-9242-a-prova-d-agua-reforcada-expansivel-cor-preto/p/MLB74678961?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798638663
   }
  ]
 }
