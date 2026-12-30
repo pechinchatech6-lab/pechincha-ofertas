@@ -1,7 +1,21 @@
 {
- "updated": 1798649213,
+ "updated": 1798649634,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3077,
+   "key": "mercadolivre:MLB18725403",
+   "title": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
+   "price": 69.99,
+   "original": 104.9,
+   "pct": 33,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_819000-MLA101180020755_122025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-chocolate-x-1kg/p/MLB18725403?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798649614
+  },
   {
    "n": 3076,
    "key": "mercadolivre:MLB53666291",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1795227737
-  },
-  {
-   "n": 3017,
-   "key": "mercadolivre:MLB34113516",
-   "title": "Caixa De Som Boombox Aiwa AWS-BBS-01-B 200w IP66 30hs De Bateria",
-   "price": 1239.9,
-   "original": 2699.0,
-   "pct": 54,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_864411-MLA99591392870_122025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/caixa-de-som-boombox-aiwa-aws-bbs-01-b-200w-ip66-30hs-de-bateria/p/MLB34113516?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795227316
   }
  ]
 }
