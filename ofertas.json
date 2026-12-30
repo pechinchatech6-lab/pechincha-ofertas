@@ -1,7 +1,21 @@
 {
- "updated": 1798637841,
+ "updated": 1798638262,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3050,
+   "key": "mercadolivre:MLB16211422",
+   "title": "Mouse Ótico para Jogos Logitech G203 LIGHTSYNC Preto",
+   "price": 108.27,
+   "original": 189.9,
+   "pct": 43,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_957206-MLA99870256007_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/mouse-otico-para-jogos-logitech-g203-lightsync-preto/p/MLB16211422?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798638242
+  },
   {
    "n": 3049,
    "key": "mercadolivre:MLB69598092",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795212456
-  },
-  {
-   "n": 2990,
-   "key": "mercadolivre:MLB31523002",
-   "title": "Pulseira Compatível Amazfit T-rex E T-rex Pró Duas Chaves",
-   "price": 29.0,
-   "original": 32.22,
-   "pct": 10,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_694277-MLU78822186991_082024-F.jpg",
-   "link": "https://www.mercadolivre.com.br/pulseira-compativel-amazfit-t-rex-e-t-rex-pro-duas-chaves/p/MLB31523002?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": false,
-   "coupon": null,
-   "ts": 1795212035
   }
  ]
 }
