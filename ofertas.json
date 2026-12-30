@@ -1,7 +1,21 @@
 {
- "updated": 1798652162,
+ "updated": 1798652583,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3084,
+   "key": "mercadolivre:MLB32419427",
+   "title": "Creme De Barbear Natura Essencial Masculino 75g",
+   "price": 24.11,
+   "original": 68.9,
+   "pct": 65,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_705845-MLA99361907550_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/creme-de-barbear-natura-essencial-masculino-75g/p/MLB32419427?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798652563
+  },
   {
    "n": 3083,
    "key": "mercadolivre:MLB81507084",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795230684
-  },
-  {
-   "n": 3024,
-   "key": "mercadolivre:MLB81483994",
-   "title": "Soundbar 350W XINGWON com 4 alto-falantes e 4.0 canais, Home Theater destacável com Dolby e DTS, Caixa De Som Bluetooth 5.3 , entradas Aux/HDMI(ARC)/USB/Óptica/",
-   "price": 312.0,
-   "original": 700.0,
-   "pct": 55,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_757334-MLA119069939232_112026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/soundbar-350w-xingwon-com-4-alto-falantes-e-4-0-canais-home-theater-destacavel-com-dolby-e-dts-caixa-de-som-bluetooth-5-/p/MLB81483994?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795230263
   }
  ]
 }
