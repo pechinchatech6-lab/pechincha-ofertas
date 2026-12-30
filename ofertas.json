@@ -1,7 +1,21 @@
 {
- "updated": 1798658899,
+ "updated": 1798659320,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3100,
+   "key": "mercadolivre:MLB65348824",
+   "title": "NIVEA Hidratante Labial Torta de Amora Ed. Limitada Bridgerton 4,8g, Lábios hidratados, Brilho delicado, HIdratação prolongada",
+   "price": 15.41,
+   "original": 26.29,
+   "pct": 41,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_720341-MLA106740632831_022026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/nivea-hidratante-labial-torta-de-amora-ed-limitada-bridgerton-4-8g-labios-hidratados-brilho-delicado-hidratacao-prolonga/p/MLB65348824?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798659300
+  },
   {
    "n": 3099,
    "key": "mercadolivre:MLB76467562",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795549447
-  },
-  {
-   "n": 3040,
-   "key": "mercadolivre:MLB50732928",
-   "title": "Nivea Hidratante Labial Rapunzel Disney Princesa 4,8g",
-   "price": 12.87,
-   "original": 26.29,
-   "pct": 51,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_772033-MLA104546636889_012026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/nivea-hidratante-labial-rapunzel-disney-princesa-4-8g/p/MLB50732928?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795238693
   }
  ]
 }
