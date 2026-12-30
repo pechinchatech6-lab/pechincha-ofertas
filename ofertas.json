@@ -1,7 +1,21 @@
 {
- "updated": 1798639104,
+ "updated": 1798639526,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3053,
+   "key": "mercadolivre:MLB82627361",
+   "title": "Mini Projetor Portátil Smart 4K Full HD 1080P 12000 Lumens Android 11 Wi-Fi 6 5G Bluetooth 5.0 LED Rotação 180° Correção Automática Cinema em Casa para Filmes S",
+   "price": 219.99,
+   "original": 399.99,
+   "pct": 45,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_679697-MLA123547069089_122026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/mini-projetor-portatil-smart-4k-full-hd-1080p-12000-lumens-android-11-wi-fi-6-5g-bluetooth-5-0-led-rotacao-180-correcao-/p/MLB82627361?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798639506
+  },
   {
    "n": 3052,
    "key": "mercadolivre:MLB18610706",
@@ -827,20 +841,6 @@
    "free_shipping": false,
    "coupon": null,
    "ts": 1795213907
-  },
-  {
-   "n": 2993,
-   "key": "mercadolivre:MLB77828327",
-   "title": "Trena Laser 40m Digital Recarregável USB Medidor Distância Área Volume Profissional Nível a Laser",
-   "price": 99.9,
-   "original": 189.9,
-   "pct": 47,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_861117-MLA116486172473_082026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/trena-laser-40m-digital-recarregavel-usb-medidor-distancia-area-volume-profissional-nivel-a-laser/p/MLB77828327?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1795213486
   }
  ]
 }
