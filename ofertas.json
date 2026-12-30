@@ -1,7 +1,21 @@
 {
- "updated": 1798659741,
+ "updated": 1798660162,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3102,
+   "key": "mercadolivre:MLB36014524",
+   "title": "Principia PS-01 Protetor Solar Facial FPS 60 40 ml",
+   "price": 49.0,
+   "original": 67.9,
+   "pct": 28,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_885738-MLA120594348313_112026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/principia-ps-01-protetor-solar-facial-fps-60-40-ml/p/MLB36014524?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798660142
+  },
   {
    "n": 3101,
    "key": "mercadolivre:MLB58623345",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798635295
-  },
-  {
-   "n": 3042,
-   "key": "mercadolivre:MLB82656217",
-   "title": "Webcam Camera 4k Full Hd Zoom 1080p 30fps C/AF,Embutido Microfone Tripé,Usb 2.0,Lente Grande Angular 100°,Rotação 360°,Tampa De Privacidade Para Pc E Notebook,P",
-   "price": 76.99,
-   "original": 269.99,
-   "pct": 71,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_700074-MLA122138506885_112026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/webcam-camera-4k-full-hd-zoom-1080p-30fps-c-af-embutido-microfone-tripe-usb-2-0-lente-grande-angular-100-rotacao-360-tam/p/MLB82656217?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798634874
   }
  ]
 }
