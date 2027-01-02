@@ -1,7 +1,21 @@
 {
- "updated": 1798902651,
+ "updated": 1798903072,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3120,
+   "key": "mercadolivre:MLB81614740",
+   "title": "Coqueteleira Shakeira Academia Whey 500ml Zelvi Com Esfera Misturadora De Metal Tampa Flip E Alça Livre De BPA Cor Cinza",
+   "price": 21.99,
+   "original": 99.0,
+   "pct": 78,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_986692-MLA120960406965_112026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/coqueteleira-shakeira-academia-whey-500ml-zelvi-com-esfera-misturadora-de-metal-tampa-flip-e-alca-livre-de-bpa-cor-cinza/p/MLB81614740?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798903052
+  },
   {
    "n": 3119,
    "key": "mercadolivre:MLB74678961",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798642878
-  },
-  {
-   "n": 3060,
-   "key": "mercadolivre:MLB66912194",
-   "title": "Bermuda Slim Adulto Feminina Dilady Cor Chocolate Tamanho G",
-   "price": 59.99,
-   "original": 99.99,
-   "pct": 40,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_620848-MLA108322008690_032026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/bermuda-slim-adulto-feminina-dilady-cor-chocolate-tamanho-g/p/MLB66912194?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798642457
   }
  ]
 }
