@@ -1,7 +1,21 @@
 {
- "updated": 1798916125,
+ "updated": 1798916546,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3152,
+   "key": "mercadolivre:MLB19314320",
+   "title": "Truss Professional Night Spa Serum 250 ml",
+   "price": 179.99,
+   "original": 399.9,
+   "pct": 55,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_987482-MLA99442023114_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/truss-professional-night-spa-serum-250-ml/p/MLB19314320?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798916526
+  },
   {
    "n": 3151,
    "key": "mercadolivre:MLB59660744",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798655090
-  },
-  {
-   "n": 3089,
-   "key": "mercadolivre:MLB76561818",
-   "title": "Relógio De Pulso Feminino Kit Folheado A Ouro 18k Kit Presente Semi Jóia Luxuosa Qualidade Marca Popsy",
-   "price": 49.9,
-   "original": 79.9,
-   "pct": 38,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_880664-MLA115851639029_082026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/relogio-de-pulso-feminino-kit-folheado-a-ouro-18k-kit-presente-semi-joia-luxuosa-qualidade-marca-popsy/p/MLB76561818?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798654669
   }
  ]
 }
