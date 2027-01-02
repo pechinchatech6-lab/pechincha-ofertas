@@ -1,7 +1,21 @@
 {
- "updated": 1798915704,
+ "updated": 1798916125,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3151,
+   "key": "mercadolivre:MLB59660744",
+   "title": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto B",
+   "price": 208.9,
+   "original": 365.99,
+   "pct": 43,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_784663-MLA117801956087_092026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/projetor-hy320-hardline-smart-tv-android-wifi-6-390-ansi-1200-lumens-full-hd-1080p-suporte-4k-hdmi-bluetooth-85-200-pole/p/MLB59660744?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798916105
+  },
   {
    "n": 3150,
    "key": "mercadolivre:MLB66400378",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798654669
-  },
-  {
-   "n": 3088,
-   "key": "mercadolivre:MLB47437377",
-   "title": "Fones De Ouvido Sem Fio Haylou Hq5 T020 Com Anc E Enc Black",
-   "price": 89.99,
-   "original": 199.99,
-   "pct": 55,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_948822-MLA96422615429_102025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/fones-de-ouvido-sem-fio-haylou-hq5-t020-com-anc-e-enc-black/p/MLB47437377?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798654248
   }
  ]
 }
