@@ -1,7 +1,21 @@
 {
- "updated": 1798909388,
+ "updated": 1798909809,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3136,
+   "key": "mercadolivre:MLB79599628",
+   "title": "Eletro Mex Caixa Caixinha De Som Bluetooth À prova d'água IPX5 Vem com ventosa, Para tomar banho, Pendrive Fm Sd TF BT TWS USB Portátil Caixa Vermelho",
+   "price": 47.49,
+   "original": 99.9,
+   "pct": 52,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_824189-MLA117900768209_092026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/eletro-mex-caixa-caixinha-de-som-bluetooth-a-prova-d-agua-ipx5-vem-com-ventosa-para-tomar-banho-pendrive-fm-sd-tf-bt-tws/p/MLB79599628?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798909789
+  },
   {
    "n": 3135,
    "key": "mercadolivre:MLB21361292",
@@ -561,20 +575,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798657616
-  },
-  {
-   "n": 3095,
-   "key": "mercadolivre:MLB79599628",
-   "title": "Eletro Mex Caixa Caixinha De Som Bluetooth À prova d'água IPX5 Vem com ventosa, Para tomar banho, Pendrive Fm Sd TF BT TWS USB Portátil Caixa Vermelho",
-   "price": 49.9,
-   "original": 99.9,
-   "pct": 50,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_824189-MLA117900768209_092026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/eletro-mex-caixa-caixinha-de-som-bluetooth-a-prova-d-agua-ipx5-vem-com-ventosa-para-tomar-banho-pendrive-fm-sd-tf-bt-tws/p/MLB79599628?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798657195
   },
   {
    "n": 3094,
