@@ -1,7 +1,21 @@
 {
- "updated": 1798905598,
+ "updated": 1798906019,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3127,
+   "key": "mercadolivre:MLB63738371",
+   "title": "Soundbar Jbl Cinema 2.1 Hdmi Arc Bluetooth 110w Rms Preto 40hz - 20khz",
+   "price": 854.99,
+   "original": 1599.0,
+   "pct": 47,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_656047-MLA102762309536_122025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/soundbar-jbl-cinema-2-1-hdmi-arc-bluetooth-110w-rms-preto-40hz-20khz/p/MLB63738371?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798905999
+  },
   {
    "n": 3126,
    "key": "mercadolivre:MLB28894895",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798645825
-  },
-  {
-   "n": 3067,
-   "key": "mercadolivre:MLB79663696",
-   "title": "1 Par Meia Polaina Aeróbica Academia Esporte Fitness Premium Cor Roxo Desenho do tecido Lisa Tamanho Único",
-   "price": 18.33,
-   "original": 27.8,
-   "pct": 34,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_987354-MLA118009293495_092026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/1-par-meia-polaina-aerobica-academia-esporte-fitness-premium-cor-roxo-desenho-do-tecido-lisa-tamanho-unico/p/MLB79663696?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798645404
   }
  ]
 }
