@@ -1,7 +1,21 @@
 {
- "updated": 1798903072,
+ "updated": 1798903493,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3121,
+   "key": "mercadolivre:MLB46439669",
+   "title": "Caixa de Som AIWA Boombox Plus 200W Bivolt AWS-BBS-01-B",
+   "price": 1450.52,
+   "original": 2500.9,
+   "pct": 42,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_853211-MLA89578985576_082025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/caixa-de-som-aiwa-boombox-plus-200w-bivolt-aws-bbs-01-b/p/MLB46439669?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798903473
+  },
   {
    "n": 3120,
    "key": "mercadolivre:MLB81614740",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798643299
-  },
-  {
-   "n": 3061,
-   "key": "mercadolivre:MLB37942985",
-   "title": "Porta Suplementos Multiuso Prottector 4 Potes Rosa",
-   "price": 37.08,
-   "original": 78.9,
-   "pct": 53,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_937024-MLU78164434728_082024-F.jpg",
-   "link": "https://www.mercadolivre.com.br/porta-suplementos-multiuso-prottector-4-potes-rosa/p/MLB37942985?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798642878
   }
  ]
 }
