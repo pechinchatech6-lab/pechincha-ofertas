@@ -1,7 +1,21 @@
 {
- "updated": 1798910230,
+ "updated": 1798910651,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3138,
+   "key": "mercadolivre:MLB45254298",
+   "title": "Tv Stick Android Streaming Hdmi Wifi 4k 128gb",
+   "price": 136.0,
+   "original": 209.0,
+   "pct": 35,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_736919-MLA95970509444_102025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/tv-stick-android-streaming-hdmi-wifi-4k-128gb/p/MLB45254298?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798910631
+  },
   {
    "n": 3137,
    "key": "mercadolivre:MLB19315994",
@@ -631,20 +645,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798655932
-  },
-  {
-   "n": 3091,
-   "key": "mercadolivre:MLB45254298",
-   "title": "Tv Stick Android Streaming Hdmi Wifi 4k 128gb",
-   "price": 139.0,
-   "original": 209.0,
-   "pct": 33,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_736919-MLA95970509444_102025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/tv-stick-android-streaming-hdmi-wifi-4k-128gb/p/MLB45254298?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798655511
   },
   {
    "n": 3090,
