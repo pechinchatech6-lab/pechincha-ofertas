@@ -1,7 +1,21 @@
 {
- "updated": 1798910651,
+ "updated": 1798911072,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3139,
+   "key": "mercadolivre:MLB79371321",
+   "title": "Depilador Aparador Elétrico Feminino Indolor 5 Em 1 Pelos Íntimo Facial Nariz Orelha Sobrancelha - Crowley",
+   "price": 45.9,
+   "original": 78.9,
+   "pct": 42,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_941388-MLA117697448455_092026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/depilador-aparador-eletrico-feminino-indolor-5-em-1-pelos-intimo-facial-nariz-orelha-sobrancelha-crowley/p/MLB79371321?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798911052
+  },
   {
    "n": 3138,
    "key": "mercadolivre:MLB45254298",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798650035
-  },
-  {
-   "n": 3077,
-   "key": "mercadolivre:MLB18725403",
-   "title": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
-   "price": 69.99,
-   "original": 104.9,
-   "pct": 33,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_819000-MLA101180020755_122025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-chocolate-x-1kg/p/MLB18725403?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798649614
   }
  ]
 }
