@@ -1,7 +1,21 @@
 {
- "updated": 1798916546,
+ "updated": 1798916967,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3153,
+   "key": "mercadolivre:MLB39249300",
+   "title": "Relógio Technos Masculino 2115MYK/1P 45 Milímetros Prata Todo em Aço Inoxidável com Calendário e Prova D´Agua 50m",
+   "price": 273.13,
+   "original": 499.0,
+   "pct": 45,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_855307-MLA110116475344_042026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/relogio-technos-masculino-2115myk-1p-45-milimetros-prata-todo-em-aco-inoxidavel-com-calendario-e-prova-d-agua-50m/p/MLB39249300?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798916947
+  },
   {
    "n": 3152,
    "key": "mercadolivre:MLB19314320",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798655932
-  },
-  {
-   "n": 3090,
-   "key": "mercadolivre:MLB50196682",
-   "title": "Sony PlayStation Store Gift Card R$ 150 (Digital)",
-   "price": 150.0,
-   "original": 372.23,
-   "pct": 60,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_902418-MLA116666090065_082026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/sony-playstation-store-gift-card-r-150-digital/p/MLB50196682?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798655090
   }
  ]
 }
