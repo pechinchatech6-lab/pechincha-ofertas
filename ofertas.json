@@ -1,7 +1,21 @@
 {
- "updated": 1798908546,
+ "updated": 1798908967,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3134,
+   "key": "mercadolivre:MLB63880325",
+   "title": "Caixa De Som Portátil Bluetooth Imenso X32 120w Ipx4 C/ 2mic Cor Prata",
+   "price": 416.0,
+   "original": 799.0,
+   "pct": 48,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_836295-MLA103217990852_012026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/caixa-de-som-portatil-bluetooth-imenso-x32-120w-ipx4-c-2mic-cor-prata/p/MLB63880325?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798908947
+  },
   {
    "n": 3133,
    "key": "mercadolivre:MLB79663696",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798648772
-  },
-  {
-   "n": 3074,
-   "key": "mercadolivre:MLB50942361",
-   "title": "Máquina De Cortar Cabelo 6 Em 1 Barba Pelo Corpo Body Groom Cor Preto",
-   "price": 119.9,
-   "original": 317.0,
-   "pct": 62,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_921221-MLA99403094166_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/maquina-de-cortar-cabelo-6-em-1-barba-pelo-corpo-body-groom-cor-preto/p/MLB50942361?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798648351
   }
  ]
 }
