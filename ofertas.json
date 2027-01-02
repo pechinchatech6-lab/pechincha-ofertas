@@ -1,7 +1,21 @@
 {
- "updated": 1798917809,
+ "updated": 1798918230,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3156,
+   "key": "mercadolivre:MLB60190954",
+   "title": "Alicate Desencapador De Fios E Crimpador Hytalux",
+   "price": 35.9,
+   "original": 41.9,
+   "pct": 14,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_825937-MLA100090806317_122025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/alicate-desencapador-de-fios-e-crimpador-hytalux/p/MLB60190954?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798918210
+  },
   {
    "n": 3155,
    "key": "mercadolivre:MLB76561818",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798657616
-  },
-  {
-   "n": 3094,
-   "key": "mercadolivre:MLB58623212",
-   "title": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder",
-   "price": 1829.9,
-   "original": 2029.9,
-   "pct": 10,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_911157-MLA122490855486_122026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/nintendo-switch-console-oled-64gb-super-mario-bros-wonder/p/MLB58623212?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798656774
   }
  ]
 }
