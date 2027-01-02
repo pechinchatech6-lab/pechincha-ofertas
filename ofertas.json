@@ -1,7 +1,21 @@
 {
- "updated": 1798911914,
+ "updated": 1798912335,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3142,
+   "key": "mercadolivre:MLB38520699",
+   "title": "Caixa de Som Boombox Plus AIWA BBS-01-LBL 200W Bluetooth 30H IP66 USB RGB",
+   "price": 1449.9,
+   "original": 2299.0,
+   "pct": 37,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_825005-MLA112458910702_062026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-lbl-200w-bluetooth-30h-ip66-usb-rgb/p/MLB38520699?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798912315
+  },
   {
    "n": 3141,
    "key": "mercadolivre:MLB82627361",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798651300
-  },
-  {
-   "n": 3080,
-   "key": "mercadolivre:MLB38650483",
-   "title": "Caixa de Som Boombox Plus AIWA BBS-01-GR 200W Bluetooth 30H IP66 USB Verde",
-   "price": 1318.68,
-   "original": 1998.0,
-   "pct": 34,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_843555-MLA99943173993_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-gr-200w-bluetooth-30h-ip66-usb-verde/p/MLB38650483?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798650877
   }
  ]
 }
