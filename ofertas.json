@@ -1,7 +1,21 @@
 {
- "updated": 1798921844,
+ "updated": 1798922265,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3164,
+   "key": "mercadolivre:MLB24112305",
+   "title": "Skelt Hidratante Amalfi Sunset 200g | Hidrata o Corpo, Vitamina E, Manteiga de Karité, Pele Hidratada por 48 Horas, Rápida Absorção, Renovação Celular, Maciez |",
+   "price": 98.17,
+   "original": 120.9,
+   "pct": 19,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_679761-MLA80376895962_112024-F.jpg",
+   "link": "https://www.mercadolivre.com.br/skelt-hidratante-amalfi-sunset-200g-hidrata-o-corpo-vitamina-e-manteiga-de-karite-pele-hidratada-por-48-horas-rapida-abs/p/MLB24112305?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798922245
+  },
   {
    "n": 3163,
    "key": "mercadolivre:MLB70332044",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798660984
-  },
-  {
-   "n": 3103,
-   "key": "mercadolivre:MLB18932156",
-   "title": "Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás",
-   "price": 152.03,
-   "original": 172.9,
-   "pct": 12,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_620576-MLA99958768953_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/ventilador-de-mesa-30cm-super-power-60w-preto-127v-6-pas/p/MLB18932156?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798660563
   }
  ]
 }
