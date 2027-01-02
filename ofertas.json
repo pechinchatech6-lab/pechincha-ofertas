@@ -1,7 +1,21 @@
 {
- "updated": 1798904335,
+ "updated": 1798904756,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3124,
+   "key": "mercadolivre:MLB50567982",
+   "title": "Controle Gamepad GameSir X5 Lite USB-C Android iPhone 15/16 Mobile Hall Effect Turbo Leve Preto",
+   "price": 155.99,
+   "original": 342.54,
+   "pct": 54,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_877627-MLA99998011217_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/controle-gamepad-gamesir-x5-lite-usb-c-android-iphone-15-16-mobile-hall-effect-turbo-leve-preto/p/MLB50567982?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798904736
+  },
   {
    "n": 3123,
    "key": "mercadolivre:MLB46220824",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798644562
-  },
-  {
-   "n": 3064,
-   "key": "mercadolivre:MLB38471378",
-   "title": "Soundbar LG S40T Bluetooth, 300W, Som Imersivo Design Compacto, Conectividade, Ideal para TV e Entretenimento em Casa",
-   "price": 1029.0,
-   "original": 1499.0,
-   "pct": 31,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_982600-MLA96151189893_102025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/soundbar-lg-s40t-bluetooth-300w-som-imersivo-design-compacto-conectividade-ideal-para-tv-e-entretenimento-em-casa/p/MLB38471378?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798644141
   }
  ]
 }
