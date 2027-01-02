@@ -1,7 +1,21 @@
 {
- "updated": 1798921002,
+ "updated": 1798921423,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3162,
+   "key": "mercadolivre:MLB73570852",
+   "title": "Creme Pré E Pós Barba Natura Homem Elo Multifuncional 75ml",
+   "price": 28.95,
+   "original": 57.9,
+   "pct": 50,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_985828-MLA112067355322_062026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/creme-pre-e-pos-barba-natura-homem-elo-multifuncional-75ml/p/MLB73570852?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798921403
+  },
   {
    "n": 3161,
    "key": "mercadolivre:MLB38728535",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798660142
-  },
-  {
-   "n": 3101,
-   "key": "mercadolivre:MLB58623345",
-   "title": "Ventilador Arno Coluna Essential 40cm 6 Pás Ve2c",
-   "price": 339.0,
-   "original": 459.0,
-   "pct": 26,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_844494-MLA121473514599_112026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/ventilador-arno-coluna-essential-40cm-6-pas-ve2c/p/MLB58623345?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798659721
   }
  ]
 }
