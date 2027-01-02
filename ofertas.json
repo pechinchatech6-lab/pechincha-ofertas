@@ -1,7 +1,21 @@
 {
- "updated": 1798912757,
+ "updated": 1798913178,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3144,
+   "key": "mercadolivre:MLB50942361",
+   "title": "Máquina De Cortar Cabelo 6 Em 1 Barba Pelo Corpo Body Groom Cor Preto",
+   "price": 119.9,
+   "original": 317.0,
+   "pct": 62,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_921221-MLA99403094166_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/maquina-de-cortar-cabelo-6-em-1-barba-pelo-corpo-body-groom-cor-preto/p/MLB50942361?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798913158
+  },
   {
    "n": 3143,
    "key": "mercadolivre:MLB61587390",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798652142
-  },
-  {
-   "n": 3082,
-   "key": "mercadolivre:MLB79287290",
-   "title": "Relógio Inteligente Xiaomi Redmi Watch 6 Active Preto",
-   "price": 283.0,
-   "original": 587.9,
-   "pct": 52,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_965138-MLA117575256419_092026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/relogio-inteligente-xiaomi-redmi-watch-6-active-preto/p/MLB79287290?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798651721
   }
  ]
 }
