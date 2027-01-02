@@ -1,7 +1,21 @@
 {
- "updated": 1798907703,
+ "updated": 1798908125,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3132,
+   "key": "mercadolivre:MLB41107786",
+   "title": "Lava Louças Praxis Portátil LLPP Semi-Automática Preto",
+   "price": 1099.99,
+   "original": 1390.0,
+   "pct": 21,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_958326-MLA118215613148_102026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/lava-loucas-praxis-portatil-llpp-semi-automatica-preto/p/MLB41107786?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798908105
+  },
   {
    "n": 3131,
    "key": "mercadolivre:MLB77579125",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798647930
-  },
-  {
-   "n": 3072,
-   "key": "mercadolivre:MLB27111981",
-   "title": "PEDESTAL P/CAIXA DE SOM HAYONIK PA 110 - AJUSTAVEL",
-   "price": 119.0,
-   "original": 144.0,
-   "pct": 17,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_881589-MLA99450920292_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/pedestal-p-caixa-de-som-hayonik-pa-110-ajustavel/p/MLB27111981?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798647509
   }
  ]
 }
