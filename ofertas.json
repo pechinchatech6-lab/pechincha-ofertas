@@ -1,7 +1,21 @@
 {
- "updated": 1798911072,
+ "updated": 1798911493,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3140,
+   "key": "mercadolivre:MLB81297572",
+   "title": "Sandália Rasteirinha Madeleine Brazil",
+   "price": 37.9,
+   "original": 49.9,
+   "pct": 24,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_965195-MLA120493473761_102026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/sandalia-rasteirinha-madeleine-brazil/p/MLB81297572?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798911473
+  },
   {
    "n": 3139,
    "key": "mercadolivre:MLB79371321",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798650456
-  },
-  {
-   "n": 3078,
-   "key": "mercadolivre:MLB62063542",
-   "title": "Despertador Digital Bluetooth G50 Relógio de Mesa LED Espelhado com Rádio FM Caixa de Som Duplo Alarme Sensor de Temperatura USB AUX Som Estéreo para Quarto Cab",
-   "price": 55.0,
-   "original": 110.0,
-   "pct": 50,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_801211-MLA118406742432_102026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/despertador-digital-bluetooth-g50-relogio-de-mesa-led-espelhado-com-radio-fm-caixa-de-som-duplo-alarme-sensor-de-tempera/p/MLB62063542?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798650035
   }
  ]
 }
