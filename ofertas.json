@@ -1,7 +1,21 @@
 {
- "updated": 1798915283,
+ "updated": 1798915704,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3150,
+   "key": "mercadolivre:MLB66400378",
+   "title": "Barbeador Aparador De Pelos Eletrico Mini Portatil Maquina De Raspar Saco Depilador Masculino Sem Dores Nao Belisca Intimo",
+   "price": 76.6,
+   "original": 179.99,
+   "pct": 57,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_863840-MLA116486434981_082026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/barbeador-aparador-de-pelos-eletrico-mini-portatil-maquina-de-raspar-saco-depilador-masculino-sem-dores-nao-belisca-inti/p/MLB66400378?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798915684
+  },
   {
    "n": 3149,
    "key": "mercadolivre:MLB47710879",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798654248
-  },
-  {
-   "n": 3087,
-   "key": "mercadolivre:MLB75792197",
-   "title": "Kit Mangueira para Compressor de Ar Portátil com Rosca M6 (40 e 20 cm) para Pneus e Infláveis",
-   "price": 32.39,
-   "original": 79.0,
-   "pct": 59,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_984516-MLA115201202355_072026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/kit-mangueira-para-compressor-de-ar-portatil-com-rosca-m6-40-e-20-cm-para-pneus-e-inflaveis/p/MLB75792197?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798653826
   }
  ]
 }
