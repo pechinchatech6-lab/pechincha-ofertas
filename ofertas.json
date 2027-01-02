@@ -1,7 +1,21 @@
 {
- "updated": 1798919072,
+ "updated": 1798919493,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3159,
+   "key": "mercadolivre:MLB57405364",
+   "title": "Geladeira Electrolux Frost Free 320L Duplex Branca (TF38)",
+   "price": 2362.12,
+   "original": 3189.0,
+   "pct": 26,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_642899-MLA92717192586_092025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-320l-duplex-branca-tf38/p/MLB57405364?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798919473
+  },
   {
    "n": 3158,
    "key": "mercadolivre:MLB50196682",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798658879
-  },
-  {
-   "n": 3098,
-   "key": "mercadolivre:MLB50127539",
-   "title": "Mario Kart™ 8 Deluxe Nintendo Switch (Digital)",
-   "price": 329.9,
-   "original": 506.29,
-   "pct": 35,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_795632-MLA115098523268_082026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/mario-kart-8-deluxe-nintendo-switch-digital/p/MLB50127539?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798658458
   }
  ]
 }
