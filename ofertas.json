@@ -1,7 +1,21 @@
 {
- "updated": 1798909809,
+ "updated": 1798910230,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3137,
+   "key": "mercadolivre:MLB19315994",
+   "title": "Shampoo Antiqueda Estimulante com Aminexil, Dercos Energy+ Vichy, 400g",
+   "price": 127.17,
+   "original": 186.9,
+   "pct": 32,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_681583-MLA117488015255_092026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/shampoo-antiqueda-estimulante-com-aminexil-dercos-energy-vichy-400g/p/MLB19315994?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798910210
+  },
   {
    "n": 3136,
    "key": "mercadolivre:MLB79599628",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798649614
-  },
-  {
-   "n": 3076,
-   "key": "mercadolivre:MLB53666291",
-   "title": "Controle Gamesir T4 Nova Lite Sem Fio Para Pc Switch Android Ios Steam Hall Effect Cor Space Purple",
-   "price": 167.62,
-   "original": 299.0,
-   "pct": 44,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_628100-MLA99480320238_112025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/controle-gamesir-t4-nova-lite-sem-fio-para-pc-switch-android-ios-steam-hall-effect-cor-space-purple/p/MLB53666291?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798649193
   }
  ]
 }
