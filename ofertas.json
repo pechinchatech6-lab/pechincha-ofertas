@@ -1,7 +1,21 @@
 {
- "updated": 1798908967,
+ "updated": 1798909388,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3135,
+   "key": "mercadolivre:MLB21361292",
+   "title": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
+   "price": 95.65,
+   "original": 143.9,
+   "pct": 34,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_721850-MLA120005044179_102026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/locao-hidratante-corporal-3-ceramidas-hidratacao-120h-cerave-473ml/p/MLB21361292?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798909368
+  },
   {
    "n": 3134,
    "key": "mercadolivre:MLB63880325",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798649193
-  },
-  {
-   "n": 3075,
-   "key": "mercadolivre:MLB81297572",
-   "title": "Sandália Rasteirinha Madeleine Brazil",
-   "price": 37.9,
-   "original": 49.9,
-   "pct": 24,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_965195-MLA120493473761_102026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/sandalia-rasteirinha-madeleine-brazil/p/MLB81297572?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798648772
   }
  ]
 }
