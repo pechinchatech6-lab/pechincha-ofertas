@@ -1,7 +1,21 @@
 {
- "updated": 1798920581,
+ "updated": 1798921002,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3161,
+   "key": "mercadolivre:MLB38728535",
+   "title": "Controle Gamesir T4 Nova Lite Sem Fio Para Pc Switch Android Ios Steam Hall Effect Cor Branco",
+   "price": 192.0,
+   "original": 299.0,
+   "pct": 36,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_955745-MLA99460748174_112025-F.jpg",
+   "link": "https://www.mercadolivre.com.br/controle-gamesir-t4-nova-lite-sem-fio-para-pc-switch-android-ios-steam-hall-effect-cor-branco/p/MLB38728535?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798920982
+  },
   {
    "n": 3160,
    "key": "mercadolivre:MLB66140783",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798659721
-  },
-  {
-   "n": 3100,
-   "key": "mercadolivre:MLB65348824",
-   "title": "NIVEA Hidratante Labial Torta de Amora Ed. Limitada Bridgerton 4,8g, Lábios hidratados, Brilho delicado, HIdratação prolongada",
-   "price": 15.41,
-   "original": 26.29,
-   "pct": 41,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_720341-MLA106740632831_022026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/nivea-hidratante-labial-torta-de-amora-ed-limitada-bridgerton-4-8g-labios-hidratados-brilho-delicado-hidratacao-prolonga/p/MLB65348824?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798659300
   }
  ]
 }
