@@ -1,7 +1,21 @@
 {
- "updated": 1798902229,
+ "updated": 1798902651,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3119,
+   "key": "mercadolivre:MLB74678961",
+   "title": "Mochila jiesipote-9242 À Prova D'água Reforçada Expansível Cor Preto",
+   "price": 89.99,
+   "original": 269.0,
+   "pct": 67,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_974980-MLA112776013576_062026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/mochila-jiesipote-9242-a-prova-d-agua-reforcada-expansivel-cor-preto/p/MLB74678961?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798902631
+  },
   {
    "n": 3118,
    "key": "mercadolivre:MLB40182325",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798642457
-  },
-  {
-   "n": 3059,
-   "key": "mercadolivre:MLB46439669",
-   "title": "Caixa de Som AIWA Boombox Plus 200W Bivolt AWS-BBS-01-B",
-   "price": 1450.52,
-   "original": 2500.9,
-   "pct": 42,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_853211-MLA89578985576_082025-F.jpg",
-   "link": "https://www.mercadolivre.com.br/caixa-de-som-aiwa-boombox-plus-200w-bivolt-aws-bbs-01-b/p/MLB46439669?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798642036
   }
  ]
 }
