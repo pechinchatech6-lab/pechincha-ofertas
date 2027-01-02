@@ -1,7 +1,21 @@
 {
- "updated": 1798903493,
+ "updated": 1798903914,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3122,
+   "key": "mercadolivre:MLB25929487",
+   "title": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+   "price": 68.99,
+   "original": 159.9,
+   "pct": 57,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/creatina-monohidratada-1kg-100-pura-dark-lab/p/MLB25929487?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798903894
+  },
   {
    "n": 3121,
    "key": "mercadolivre:MLB46439669",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798643720
-  },
-  {
-   "n": 3062,
-   "key": "mercadolivre:MLB74882390",
-   "title": "Caixa De Som Amplificada Mondial Cm-220-n Bluetooth",
-   "price": 245.89,
-   "original": 399.0,
-   "pct": 38,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_674559-MLA114054123735_072026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/caixa-de-som-amplificada-mondial-cm-220-n-bluetooth/p/MLB74882390?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798643299
   }
  ]
 }
