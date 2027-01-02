@@ -1,7 +1,21 @@
 {
- "updated": 1798664375,
+ "updated": 1798900124,
  "channel": "pechinchatechbr",
  "items": [
+  {
+   "n": 3113,
+   "key": "mercadolivre:MLB64333789",
+   "title": "Motorola Moto G06 Dual Sim 128GB, 4GB de RAM (até 12GB), bateria de 5200 mAh, Gorilla Glass 3 e proteção IP64.",
+   "price": 1047.79,
+   "original": 7209.0,
+   "pct": 85,
+   "image": "https://http2.mlstatic.com/D_NQ_NP_950509-MLA104892646697_012026-F.jpg",
+   "link": "https://www.mercadolivre.com.br/motorola-moto-g06-dual-sim-128gb-4gb-de-ram-ate-12gb-bateria-de-5200-mah-gorilla-glass-3-e-protecao-ip64/p/MLB64333789?matt_tool=77739078&matt_word=instagram",
+   "store": "mercadolivre",
+   "free_shipping": true,
+   "coupon": null,
+   "ts": 1798900104
+  },
   {
    "n": 3112,
    "key": "mercadolivre:MLB22203782",
@@ -827,20 +841,6 @@
    "free_shipping": true,
    "coupon": null,
    "ts": 1798639927
-  },
-  {
-   "n": 3053,
-   "key": "mercadolivre:MLB82627361",
-   "title": "Mini Projetor Portátil Smart 4K Full HD 1080P 12000 Lumens Android 11 Wi-Fi 6 5G Bluetooth 5.0 LED Rotação 180° Correção Automática Cinema em Casa para Filmes S",
-   "price": 219.99,
-   "original": 399.99,
-   "pct": 45,
-   "image": "https://http2.mlstatic.com/D_NQ_NP_679697-MLA123547069089_122026-F.jpg",
-   "link": "https://www.mercadolivre.com.br/mini-projetor-portatil-smart-4k-full-hd-1080p-12000-lumens-android-11-wi-fi-6-5g-bluetooth-5-0-led-rotacao-180-correcao-/p/MLB82627361?matt_tool=77739078&matt_word=instagram",
-   "store": "mercadolivre",
-   "free_shipping": true,
-   "coupon": null,
-   "ts": 1798639506
   }
  ]
 }
